@@ -39,5 +39,5 @@ CSV_HELP = [
 ]
 
 IMPORT_NAME = "csv"
-IMPORT_CHECK = "csv\."
+IMPORT_CHECK = r"csv\."
 IMPORT_STATEMENT = "import csv"
