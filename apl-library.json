@@ -1,6 +1,6 @@
 {
   "name": "csv",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "مكتبة csv للغة APL",
   "description": "كلمات عربية إضافية للغة APL (csv).",
   "entry": "csv_funcs.py",
